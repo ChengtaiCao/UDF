@@ -1,0 +1,7 @@
+opencv-python
+imgaug
+pickle5
+tqdm
+p_tqdm
+Shapely
+spatial-correlation-sampler
